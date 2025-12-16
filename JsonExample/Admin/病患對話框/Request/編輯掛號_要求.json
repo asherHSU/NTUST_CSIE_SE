@@ -1,0 +1,9 @@
+{
+  "data": {
+    "RegisterData": {
+      "id": 1,
+      "patient": 2,
+      "doctor": 3
+    }
+  }
+}

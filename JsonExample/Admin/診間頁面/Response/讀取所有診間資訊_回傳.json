@@ -1,0 +1,22 @@
+{
+	"status": "success",
+	"code": 200,
+	"data": {
+		"ClincRoom": [
+			{
+				"id": 0,
+				"name": "R001",
+				"subject": 0,
+				"nowNumber": 0,
+				"isActive": true
+			},
+			{
+				"id": 1,
+				"name": "R002",
+				"subject": 1,
+				"nowNumber": 0,
+				"isActive": true
+			}
+		]
+	}
+}

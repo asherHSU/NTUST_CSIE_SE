@@ -1,0 +1,22 @@
+{
+  "status": "success",
+  "code": 200,
+  "data": {
+    "ClinicRoom": {
+      "id": 5,
+      "subject": 4,
+      "nowNumber": 1,
+      "isActive": true
+    },
+    "RegisterData": [
+      { "id": 33, "patient": 5, "doctor": 5, "time": "2025-11-16T11:40:00+08:00", "registerStatus": 2 },
+      { "id": 34, "patient": 10, "doctor": 5, "time": "2025-11-16T11:45:00+08:00", "registerStatus": 1 },
+      { "id": 35, "patient": 15, "doctor": 5, "time": "2025-11-16T11:50:00+08:00", "registerStatus": 2 },
+      { "id": 36, "patient": 20, "doctor": 5, "time": "2025-11-16T11:55:00+08:00", "registerStatus": 1},
+      { "id": 37, "patient": 25, "doctor": 5, "time": "2025-11-16T12:00:00+08:00", "registerStatus": 2 },
+      { "id": 38, "patient": 30, "doctor": 5, "time": "2025-11-16T12:05:00+08:00", "registerStatus": 1 },
+      { "id": 39, "patient": 35, "doctor": 5, "time": "2025-11-16T12:10:00+08:00", "registerStatus": 2 },
+      { "id": 40, "patient": 40, "doctor": 5, "time": "2025-11-16T12:15:00+08:00", "registerStatus": 1 }
+    ]
+  }
+}

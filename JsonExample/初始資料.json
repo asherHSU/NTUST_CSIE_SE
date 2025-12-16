@@ -1,0 +1,100 @@
+{
+	"status": "success",
+	"code": 200,
+	"data": {
+		"RegisterStatus": [
+			{
+				"id": 0,
+				"name": "未報到"
+			},
+			{
+				"id": 1,
+				"name": "已報到"
+			},
+			{
+				"id": 2,
+				"name": "已過號"
+			}
+		],
+		"Subject": [
+			{
+				"id": 0,
+				"name": "內科"
+			},
+			{
+				"id": 1,
+				"name": "骨科"
+			}
+		],
+		"ClincRoom": [
+			{
+				"id": 0,
+				"name": "R001",
+				"subject": 0,
+				"nowNumber": 0,
+				"isActive":true
+			},
+			{
+				"id": 1,
+				"name": "R002",
+				"subject": 1,
+				"nowNumber": 0,
+				"isActive":true
+			}
+		],
+		"Doctor": [
+			{
+				"id": 0,
+				"name": "王大明"
+			},
+			{
+				"id": 1,
+				"name": "陳大華"
+			}
+		],
+		"DoctorClinicRelation": [
+			{
+				"id": 0,
+				"doctor": 0,
+				"clinicRoom": 0
+			},
+			{
+				"id": 1,
+				"doctor": 1,
+				"clinicRoom": 1
+			}
+		],
+		"Patient": [
+			{
+				"id": 0,
+				"name": "張小明",
+				"humanId": "A123456789",
+				"birthday": "2005-12-18",
+				"gender": "male"
+			},
+			{
+				"id": 1,
+				"name": "許小華",
+				"humanId": "A223456789",
+				"birthday": "2004-07-08",
+				"gender": "female"
+			}
+		],
+		"RegisterData": [
+			{
+				"id": 0,
+				"patient": 0,
+				"doctor": 0,
+				"time": "2025-10-10T10:11:42+08:00",
+				"registerStatus": 0
+			},
+			{
+				"id": 1,
+				"patient": 1,
+				"doctor": 1,
+				"time": "2025-10-10T10:12:31+08:00",
+				"registerStatus": 1
+			}
+		]
+	}
+}

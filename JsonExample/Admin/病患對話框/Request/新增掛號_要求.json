@@ -1,0 +1,9 @@
+{
+  "data": {
+    "RegisterData": {
+      "patient": 1,
+      "doctor": 1,
+      "time": "2025-10-30T14:00:00+08:00"
+    }
+  }
+}

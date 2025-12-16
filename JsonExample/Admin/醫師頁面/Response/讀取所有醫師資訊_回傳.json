@@ -1,0 +1,54 @@
+{
+	"status": "success",
+	"code": 200,
+	"data": {
+		"Subject": [
+			{
+				"id": 0,
+				"name": "����"
+			},
+			{
+				"id": 1,
+				"name": "����"
+			}
+		],
+		"ClincRoom": [
+			{
+				"id": 0,
+				"subject": 0,
+				"room": "A101",
+				"nowNumber": 0,
+				"isActive": true
+			},
+			{
+				"id": 1,
+				"subject": 1,
+				"room": "B202",
+				"nowNumber": 0,
+				"isActive": true
+			}
+		],
+		"Doctor": [
+			{
+				"id": 0,
+				"name": "���j��"
+			},
+			{
+				"id": 1,
+				"name": "���j��"
+			}
+		],
+		"DoctorClinicRelation": [
+			{
+				"id": 0,
+				"doctor": 0,
+				"clinicRoom": 0
+			},
+			{
+				"id": 1,
+				"doctor": 1,
+				"clinicRoom": 1
+			}
+		]
+	}
+}

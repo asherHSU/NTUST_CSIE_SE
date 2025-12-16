@@ -1,0 +1,751 @@
+{
+	"info": {
+		"_postman_id": "6af6b4b2-fe4f-452c-844d-3ba0ef629559",
+		"name": "軟體工程 Project API",
+		"description": "自動由 JsonExample 產生的 Postman Collection",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "47960944"
+	},
+	"item": [
+		{
+			"name": "根端點",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{base_url}}/{{api_version}}",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"{{api_version}}"
+					]
+				},
+				"description": "獲取 API 基本信息"
+			},
+			"response": []
+		},
+		{
+			"name": "健康檢查",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{base_url}}/{{api_version}}/health",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"{{api_version}}",
+						"health"
+					]
+				},
+				"description": "測試 API 健康狀態"
+			},
+			"response": []
+		},
+		{
+			"name": "取得所有資料",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{base_url}}/{{api_version}}/allData/get",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"{{api_version}}",
+						"allData",
+						"get"
+					]
+				},
+				"description": "取得所有資料"
+			},
+			"response": []
+		},
+		{
+			"name": "Android - 報到",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"data\": {\n    \"Patient\": {\n      \"id\": 46\n    },\n    \"ClinicRoom\": {\n      \"id\": 1\n    }\n  }\n}"
+				},
+				"url": {
+					"raw": "{{base_url}}/{{api_version}}/android/checkin",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"{{api_version}}",
+						"android",
+						"checkin"
+					]
+				},
+				"description": "報到（自 JsonExample 轉換）"
+			},
+			"response": []
+		},
+		{
+			"name": "Android - 取得診間資料",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"data\": {\n    \"ClinicRoom\": {\n      \"id\": 1\n    }\n  }\n}"
+				},
+				"url": {
+					"raw": "{{base_url}}/{{api_version}}/android/fetchClinic",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"{{api_version}}",
+						"android",
+						"fetchClinic"
+					]
+				},
+				"description": "取得診間資料 修正為正確 API 路徑與 POST body"
+			},
+			"response": []
+		},
+		{
+			"name": "Admin/醫師頁面 - 取得醫師",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{base_url}}/{{api_version}}/admin/doctors/get",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"{{api_version}}",
+						"admin",
+						"doctors",
+						"get"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "成功回傳醫師資料",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": ""
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "Text",
+					"header": [],
+					"cookie": [],
+					"body": "{\n  \"status\": \"success\",\n  \"data\": [\n    {\n      \"name\": \"李曉明\",\n      \"departments\": [\"內科\", \"外科\"]\n    }\n  ]\n}"
+				}
+			]
+		},
+		{
+			"name": "Admin/醫師頁面 - 新增醫師",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"data\": {\n    \"Doctor\": {\n      \"name\": \"李曉明\",\n      \"roomID\": 3\n    }\n  }\n}"
+				},
+				"url": {
+					"raw": "{{base_url}}/{{api_version}}/admin/doctors/create",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"{{api_version}}",
+						"admin",
+						"doctors",
+						"create"
+					]
+				},
+				"description": "新增醫師（自 JsonExample 轉換）"
+			},
+			"response": []
+		},
+		{
+			"name": "Admin/醫師頁面 - 編輯醫師",
+			"request": {
+				"method": "PUT",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"data\": {\n    \"Doctor\": {\n      \"id\": 2,\n      \"name\": \"Dr. Eric\",\n      \"roomID\": 3\n    }\n  }\n}"
+				},
+				"url": {
+					"raw": "{{base_url}}/{{api_version}}/admin/doctors/update",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"{{api_version}}",
+						"admin",
+						"doctors",
+						"update"
+					]
+				},
+				"description": "編輯醫師（自 JsonExample 轉換）"
+			},
+			"response": []
+		},
+		{
+			"name": "Admin/醫師頁面 - 刪除醫師",
+			"request": {
+				"method": "DELETE",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"data\": {\n    \"Doctor\": {\n      \"id\": 2\n    }\n  }\n}"
+				},
+				"url": {
+					"raw": "{{base_url}}/{{api_version}}/admin/doctors/delete",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"{{api_version}}",
+						"admin",
+						"doctors",
+						"delete"
+					]
+				},
+				"description": "刪除醫師（自 JsonExample 轉換）"
+			},
+			"response": []
+		},
+		{
+			"name": "Admin/病患頁面 - 取得病患",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{base_url}}/{{api_version}}/admin/patients/get",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"{{api_version}}",
+						"admin",
+						"patients",
+						"get"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Admin/病患頁面 - 新增病患",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"data\": {\n    \"Patient\": {\n      \"name\": \"王中立\",\n      \"humanId\": \"Z135529382\",\n      \"birthday\": \"1988-11-01\",\n      \"gender\": \"male\"\n    }\n  }\n}"
+				},
+				"url": {
+					"raw": "{{base_url}}/{{api_version}}/admin/patients/create",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"{{api_version}}",
+						"admin",
+						"patients",
+						"create"
+					]
+				},
+				"description": "新增病患（自 JsonExample 轉換）"
+			},
+			"response": []
+		},
+		{
+			"name": "Admin/病患頁面 - 編輯病患",
+			"request": {
+				"method": "PUT",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"data\": {\n    \"Patient\": {\n      \"id\": 3,\n      \"name\": \"陳XX\",\n      \"humanId\": \"J234451928\",\n      \"birthday\": \"1989-06-15\",\n      \"gender\": \"female\"\n    }\n  }\n}"
+				},
+				"url": {
+					"raw": "{{base_url}}/{{api_version}}/admin/patients/update",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"{{api_version}}",
+						"admin",
+						"patients",
+						"update"
+					]
+				},
+				"description": "編輯病患（自 JsonExample 轉換）"
+			},
+			"response": []
+		},
+		{
+			"name": "Admin/病患頁面 - 刪除病患",
+			"request": {
+				"method": "DELETE",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"data\": {\n    \"Patient\": {\n      \"id\": 1\n    }\n  }\n}"
+				},
+				"url": {
+					"raw": "{{base_url}}/{{api_version}}/admin/patients/delete",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"{{api_version}}",
+						"admin",
+						"patients",
+						"delete"
+					]
+				},
+				"description": "刪除病患（自 JsonExample 轉換）"
+			},
+			"response": []
+		},
+		{
+			"name": "Admin/病患對話框 - 取得掛號",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{base_url}}/{{api_version}}/admin/registrations/get",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"{{api_version}}",
+						"admin",
+						"registrations",
+						"get"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Admin/病患對話框 - 新增掛號",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"data\": {\n    \"RegisterData\": {\n      \"patientID\": 1,\n      \"doctorID\": 1,\n      \"time\": \"2025-10-30T14:00:00+08:00\",\n      \"state\": 3\n    }\n  }\n}"
+				},
+				"url": {
+					"raw": "{{base_url}}/{{api_version}}/admin/registrations/create",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"{{api_version}}",
+						"admin",
+						"registrations",
+						"create"
+					]
+				},
+				"description": "新增掛號（自 JsonExample 轉換）"
+			},
+			"response": []
+		},
+		{
+			"name": "Admin/病患對話框 - 編輯掛號",
+			"request": {
+				"method": "PUT",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"data\": {\n    \"RegisterData\": {\n      \"id\": 2,\n      \"patientID\": 2,\n      \"doctorID\": 4,\n      \"time\": \"2025-11-16 09:05:00+08:00\",\n      \"state\": 3\n    }\n  }\n}"
+				},
+				"url": {
+					"raw": "{{base_url}}/{{api_version}}/admin/registrations/update",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"{{api_version}}",
+						"admin",
+						"registrations",
+						"update"
+					]
+				},
+				"description": "編輯掛號（自 JsonExample 轉換）"
+			},
+			"response": []
+		},
+		{
+			"name": "Admin/病患對話框 - 刪除掛號",
+			"request": {
+				"method": "DELETE",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"data\": {\n    \"RegisterData\": {\n      \"id\": 3\n    }\n  }\n}"
+				},
+				"url": {
+					"raw": "{{base_url}}/{{api_version}}/admin/registrations/delete",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"{{api_version}}",
+						"admin",
+						"registrations",
+						"delete"
+					]
+				},
+				"description": "刪除掛號（自 JsonExample 轉換）"
+			},
+			"response": []
+		},
+		{
+			"name": "Admin/診間頁面 - 取得診間",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"url": {
+					"raw": "{{base_url}}/{{api_version}}/admin/clinics/get",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"{{api_version}}",
+						"admin",
+						"clinics",
+						"get"
+					]
+				},
+				"description": "取得診間資料"
+			},
+			"response": []
+		},
+		{
+			"name": "Admin/診間頁面 - 新增診間",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"data\": {\n    \"ClinicRoom\": {\n      \"name\": \"R001\",\n      \"subject\": 0,\n      \"nowNumber\": 0,\n      \"isActive\": true\n    }\n  }\n}"
+				},
+				"url": {
+					"raw": "{{base_url}}/{{api_version}}/admin/clinics/create",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"{{api_version}}",
+						"admin",
+						"clinics",
+						"create"
+					]
+				},
+				"description": "新增診間（自 JsonExample 轉換）"
+			},
+			"response": []
+		},
+		{
+			"name": "Admin/診間頁面 - 編輯診間",
+			"request": {
+				"method": "PUT",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"data\": {\n    \"ClinicRoom\": {\n      \"id\": 1, \n      \"name\": \"R123\",\n      \"subject\": 1,\n      \"nowNumber\": 0,\n      \"isActive\": true\n    }\n  }\n}"
+				},
+				"url": {
+					"raw": "{{base_url}}/{{api_version}}/admin/clinics/update",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"{{api_version}}",
+						"admin",
+						"clinics",
+						"update"
+					]
+				},
+				"description": "編輯診間（自 JsonExample 轉換）"
+			},
+			"response": []
+		},
+		{
+			"name": "Admin/診間頁面 - 刪除診間",
+			"request": {
+				"method": "DELETE",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"data\": {\n    \"ClinicRoom\": {\n      \"id\": 3\n    }\n  }\n}"
+				},
+				"url": {
+					"raw": "{{base_url}}/{{api_version}}/admin/clinics/delete",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"{{api_version}}",
+						"admin",
+						"clinics",
+						"delete"
+					]
+				},
+				"description": "刪除診間（自 JsonExample 轉換）"
+			},
+			"response": []
+		},
+		{
+			"name": "Admin/診間頁面 - 重製診間號碼",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"data\": {\n    \"ClinicRoom\": {\n      \"id\": 2\n    }\n  }\n}"
+				},
+				"url": {
+					"raw": "{{base_url}}/{{api_version}}/admin/clinics/reset",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"{{api_version}}",
+						"admin",
+						"clinics",
+						"reset"
+					]
+				},
+				"description": "重製診間號碼（自 JsonExample 轉換）"
+			},
+			"response": []
+		},
+		{
+			"name": "Admin/診間控制頁面 - 取得診間資料",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"data\": {\n    \"ClinicRoom\": {\n      \"id\": 1\n    }\n  }\n}"
+				},
+				"url": {
+					"raw": "{{base_url}}/{{api_version}}/admin/clinic-control/get",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"{{api_version}}",
+						"admin",
+						"clinic-control",
+						"get"
+					]
+				},
+				"description": "取得診間資料（自 JsonExample 轉換）"
+			},
+			"response": []
+		},
+		{
+			"name": "Admin/診間控制頁面 - 更改掛號狀態",
+			"request": {
+				"method": "PUT",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"data\": {\n    \"RegisterData\": {\n      \"id\": 41,\n      \"state\": 3\n    }\n  }\n}"
+				},
+				"url": {
+					"raw": "{{base_url}}/{{api_version}}/admin/clinic-control/changeRegisterState",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"{{api_version}}",
+						"admin",
+						"clinic-control",
+						"changeRegisterState"
+					]
+				},
+				"description": "更改掛號狀態"
+			},
+			"response": []
+		},
+		{
+			"name": "Admin/診間控制頁面 - 取得診間list",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"data\": {\n    \"ClinicRoom\": {\n      \"id\": 1\n    }\n  }\n}"
+				},
+				"url": {
+					"raw": "{{base_url}}/{{api_version}}/admin/clinic-control/get",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"{{api_version}}",
+						"admin",
+						"clinic-control",
+						"get"
+					]
+				},
+				"description": "更改掛號狀態"
+			},
+			"response": []
+		},
+		{
+			"name": "Admin/診間控制頁面 - 跳至特定號碼",
+			"request": {
+				"method": "PUT",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"data\": {\n    \"ClinicRoomId\": 1,\n    \"RegisterDataOrderNumber\": 9\n  }\n}"
+				},
+				"url": {
+					"raw": "{{base_url}}/{{api_version}}/admin/clinic-control/gotoRegister",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"{{api_version}}",
+						"admin",
+						"clinic-control",
+						"gotoRegister"
+					]
+				},
+				"description": "跳至特定號碼"
+			},
+			"response": []
+		}
+	],
+	"variable": [
+		{
+			"key": "base_url",
+			"value": "http://localhost:5000",
+			"type": "string"
+		},
+		{
+			"key": "api_version",
+			"value": "/api/v1",
+			"type": "string"
+		}
+	]
+}

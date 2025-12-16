@@ -1,0 +1,210 @@
+{
+  "info": {
+    "name": "Data Collector API",
+    "description": "數據收集 API 測試集合",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://localhost:5000",
+      "type": "string"
+    },
+    {
+      "key": "api_version",
+      "value": "/api/v1",
+      "type": "string"
+    }
+  ],
+  "item": [
+    {
+      "name": "健康檢查",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}{{api_version}}/health",
+          "host": ["{{base_url}}"],
+          "path": ["{{api_version}}", "health"]
+        },
+        "description": "測試 API 健康狀態"
+      },
+      "response": []
+    },
+    {
+      "name": "根端點",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/",
+          "host": ["{{base_url}}"],
+          "path": [""]
+        },
+        "description": "獲取 API 基本信息"
+      },
+      "response": []
+    },
+    {
+      "name": "保存 IMU 數據",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"timestamp\": 1692951123456,\n  \"interval\": 0.01,\n  \"deltaAngles\": [0.001, -0.002, 0.0005],\n  \"avgAngularVelocity\": [0.01, 0.02, -0.01],\n  \"avgAccelVelocity\": [0.0, -0.2, 9.8],\n  \"sampleCount\": 10\n}"
+        },
+        "url": {
+          "raw": "{{base_url}}{{api_version}}/imu",
+          "host": ["{{base_url}}"],
+          "path": ["{{api_version}}", "imu"]
+        },
+        "description": "保存 IMU 傳感器數據"
+      },
+      "response": []
+    },
+    {
+      "name": "保存點擊數據",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"x\": 150.5,\n  \"y\": 320.0,\n  \"timestamp\": 1692951123456,\n  \"hasRapidClicks\": false,\n  \"hasIntegerCoordinates\": true\n}"
+        },
+        "url": {
+          "raw": "{{base_url}}{{api_version}}/click",
+          "host": ["{{base_url}}"],
+          "path": ["{{api_version}}", "click"]
+        },
+        "description": "保存點擊事件數據"
+      },
+      "response": []
+    },
+    {
+      "name": "錯誤測試 - 缺少欄位的 IMU 數據",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"timestamp\": 1692951123456,\n  \"interval\": 0.01\n}"
+        },
+        "url": {
+          "raw": "{{base_url}}{{api_version}}/imu",
+          "host": ["{{base_url}}"],
+          "path": ["{{api_version}}", "imu"]
+        },
+        "description": "測試缺少必要欄位的錯誤處理"
+      },
+      "response": []
+    },
+    {
+      "name": "錯誤測試 - 無效 JSON",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "invalid json data"
+        },
+        "url": {
+          "raw": "{{base_url}}{{api_version}}/imu",
+          "host": ["{{base_url}}"],
+          "path": ["{{api_version}}", "imu"]
+        },
+        "description": "測試無效 JSON 格式的錯誤處理"
+      },
+      "response": []
+    },
+    {
+      "name": "錯誤測試 - 缺少欄位的點擊數據",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"x\": 150.5,\n  \"y\": 320.0\n}"
+        },
+        "url": {
+          "raw": "{{base_url}}{{api_version}}/click",
+          "host": ["{{base_url}}"],
+          "path": ["{{api_version}}", "click"]
+        },
+        "description": "測試點擊數據缺少必要欄位的錯誤處理"
+      },
+      "response": []
+    },
+    {
+      "name": "動態 IMU 數據",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"timestamp\": {{$timestamp}},\n  \"interval\": 0.01,\n  \"deltaAngles\": [0.001, -0.002, 0.0005],\n  \"avgAngularVelocity\": [0.01, 0.02, -0.01],\n  \"avgAccelVelocity\": [0.0, -0.2, 9.8],\n  \"sampleCount\": 10\n}"
+        },
+        "url": {
+          "raw": "{{base_url}}{{api_version}}/imu",
+          "host": ["{{base_url}}"],
+          "path": ["{{api_version}}", "imu"]
+        },
+        "description": "使用動態時間戳的 IMU 數據"
+      },
+      "response": []
+    },
+    {
+      "name": "動態點擊數據",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"x\": {{$randomInt 0 400}},\n  \"y\": {{$randomInt 0 800}},\n  \"timestamp\": {{$timestamp}},\n  \"hasRapidClicks\": {{$randomBoolean}},\n  \"hasIntegerCoordinates\": {{$randomBoolean}}\n}"
+        },
+        "url": {
+          "raw": "{{base_url}}{{api_version}}/click",
+          "host": ["{{base_url}}"],
+          "path": ["{{api_version}}", "click"]
+        },
+        "description": "使用動態隨機數據的點擊數據"
+      },
+      "response": []
+    }
+  ]
+} 

@@ -1,0 +1,9 @@
+{
+	"data": {
+		"ClinicRoom": {
+			"subject": 2,
+			"nowNumber": 0,
+			"isActive": true
+		}
+	}
+}

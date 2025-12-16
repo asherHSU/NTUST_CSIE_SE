@@ -1,0 +1,43 @@
+<resources>
+    <string name="st_title">無接觸自助掛號系統</string>
+    <string name="st_clinicNumber">診間</string>
+    <string name="st_doctorName_colon">醫生：</string>
+    <string name="st_nowNumber">現在號碼</string>
+    <string name="st_patientName_colon">姓名：</string>
+    <string name="st_patientName">姓名</string>
+    <string name="st_gender_colon">性別：</string>
+    <string name="st_birthday_colon">出生日期：</string>
+    <string name="st_patientHumanId_colon">身分證號：</string>
+    <string name="st_patientHumanId">身分證號</string>
+    <string name="st_register">報到</string>
+    <string name="st_waitList">等待名單</string>
+    <string name="st_passList">過號名單</string>
+    <string name="st_serialNumber">排序</string>
+    <string name="st_sensitivity">靈敏度</string>
+    <string name="st_add5">+5</string>
+    <string name="st_add1">+1</string>
+    <string name="st_minus5">-5</string>
+    <string name="st_minus1">-1</string>
+    <string name="st_confirm">OK</string>
+    <string name="st_serverIp">伺服器IP</string>
+    <string name="st_serverPort">伺服器Port</string>
+    <string name="st_serverIpHint">請輸入伺服器IP</string>
+    <string name="st_serverPortHint">請輸入伺服器Port</string>
+    <string name="st_patientHumanIdHint">請輸入身分證號</string>
+    <string name="st_openCamera">開啟攝影機掃描</string>
+
+    <string name="app_name">RegisterSystem2</string>
+    <string name="clinicNumber">--</string>
+    <string name="clinicName">--</string>
+    <string name="clinicDepartment">--</string>
+    <string name="doctorName">--</string>
+    <string name="nowNumber">--</string>
+    <string name="patientName">--</string>
+    <string name="gender">--</string>
+    <string name="birthday">--</string>
+    <string name="patientHumanId">--</string>
+    <string name="sensitivity">100</string>
+    <string name="serverIp">127.0.0.1</string>
+    <string name="serverPort">8080</string>
+    <string name="show_camera">show camera</string>
+</resources>

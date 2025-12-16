@@ -1,0 +1,27 @@
+{
+	"status": "success",
+	"code": 200,
+	"data": {
+		"clinicRoom": {
+			"id": 0,
+			"name": "R001",
+			"subject": 1,
+			"nowNumber": 1,
+			"isActive":true
+		},
+		"registerData": [
+			{
+				"id": 0,
+				"patient": 0,
+				"time": "2025-10-10T10:11:42+08:00",
+				"registerStatus": 0
+			},
+			{
+				"id": 1,
+				"patient": 1,
+				"time": "2025-10-10T10:12:31+08:00",
+				"registerStatus": 1
+			}
+		]
+	}
+}

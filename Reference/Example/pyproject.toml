@@ -1,0 +1,24 @@
+[project]
+name = "data-collector"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "flask==3.0.0",
+    "sqlalchemy==2.0.23",
+    "gunicorn==21.2.0",
+    "psycopg2-binary==2.9.9",
+    "pydantic==2.5.0",
+    "python-dotenv==1.0.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest==7.4.3",
+    "pytest-flask==1.3.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["application*", "domain*", "interfaces*", "infrastructure"]

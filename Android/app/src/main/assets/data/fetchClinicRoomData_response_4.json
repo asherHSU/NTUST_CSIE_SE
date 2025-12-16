@@ -1,0 +1,31 @@
+{
+	"status": "success",
+	"code": 200,
+	"data": {
+		"ClinicRoom": {
+			"id": 4,
+			"name":"RoomD",
+			"subject": 4,
+			"nowNumber": 1,
+			"isActive": true
+		},
+		"RegisterData": [
+			{ "id": 25, "patient": 4, "doctor": 4, "time": "2025-11-16T11:00:00+08:00", "registerStatus": 4 },
+			{ "id": 26, "patient": 9, "doctor": 4, "time": "2025-11-16T11:05:00+08:00", "registerStatus": 4 },
+			{ "id": 27, "patient": 14, "doctor": 4, "time": "2025-11-16T11:10:00+08:00", "registerStatus": 3 },
+			{ "id": 28, "patient": 19, "doctor": 4, "time": "2025-11-16T11:15:00+08:00", "registerStatus": 3 },
+			{ "id": 29, "patient": 24, "doctor": 4, "time": "2025-11-16T11:20:00+08:00", "registerStatus": 4 },
+			{ "id": 30, "patient": 29, "doctor": 4, "time": "2025-11-16T11:25:00+08:00", "registerStatus": 4 },
+			{ "id": 31, "patient": 34, "doctor": 4, "time": "2025-11-16T11:30:00+08:00", "registerStatus": 3 },
+			{ "id": 32, "patient": 39, "doctor": 4, "time": "2025-11-16T11:35:00+08:00", "registerStatus": 3 },
+			{ "id": 65, "patient": 44, "doctor": 4, "time": "2025-11-16T15:00:00+08:00", "registerStatus": 1 },
+			{ "id": 66, "patient": 49, "doctor": 4, "time": "2025-11-16T15:05:00+08:00", "registerStatus": 2 },
+			{ "id": 67, "patient": 54, "doctor": 4, "time": "2025-11-16T15:10:00+08:00", "registerStatus": 1 },
+			{ "id": 68, "patient": 59, "doctor": 4, "time": "2025-11-16T15:15:00+08:00", "registerStatus": 2 },
+			{ "id": 69, "patient": 64, "doctor": 4, "time": "2025-11-16T15:20:00+08:00", "registerStatus": 1 },
+			{ "id": 70, "patient": 69, "doctor": 4, "time": "2025-11-16T15:25:00+08:00", "registerStatus": 2 },
+			{ "id": 71, "patient": 74, "doctor": 4, "time": "2025-11-16T15:30:00+08:00", "registerStatus": 1 },
+			{ "id": 72, "patient": 79, "doctor": 4, "time": "2025-11-16T15:35:00+08:00", "registerStatus": 2 }
+		]
+	}
+}

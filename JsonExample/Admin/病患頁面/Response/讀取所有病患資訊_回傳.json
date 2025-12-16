@@ -1,0 +1,22 @@
+{
+  "status": "success",
+  "code": 200,
+  "data": {
+    "Patient": [
+      {
+        "id": 0,
+        "name": "張小明",
+        "humanId": "A123456789",
+        "birthday": "2005-12-18",
+        "gender": "male"
+      },
+      {
+        "id": 1,
+        "name": "許小華",
+        "humanId": "A223456789",
+        "birthday": "2004-07-08",
+        "gender": "female"
+      }
+    ]
+  }
+}

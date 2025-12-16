@@ -1,0 +1,10 @@
+{
+	"data": {
+		"clinicRoom": {
+			"id": 0,
+			"subject": 1,
+			"nowNumber": 2,
+			"isActive": false
+		}
+	}
+}

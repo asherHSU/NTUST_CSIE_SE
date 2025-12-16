@@ -1,0 +1,9 @@
+id,name,subject,nowNumber,isActive
+1,RoomA,0,0,True
+2,RoomB,0,0,True
+3,RoomC,2,0,True
+4,RoomD,3,0,True
+5,RoomE,4,0,True
+6,RoomF,5,0,True
+7,RoomG,6,0,True
+8,RoomH,3,0,True

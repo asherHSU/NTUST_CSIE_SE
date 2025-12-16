@@ -1,0 +1,9 @@
+{
+  "status": "success",
+  "code": 200,
+  "data": {
+    "RegisterData": {
+      "id": 2
+    }
+  }
+}

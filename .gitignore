@@ -1,0 +1,43 @@
+# Android build artifacts
+*.apk
+*.ap_
+*.dex
+*.class
+*.jar
+*.keystore
+*.jks
+*.iml
+.idea/
+Android/.idea/*
+.gradle/
+local.properties
+*.hprof
+captures/
+.DS_Store
+Android/build/
+Android/captures/
+.externalNativeBuild/
+.cxx/
+
+# Python build artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+tempCodeRunnerFile.py
+
+# Packaging
+**/__pycache__/
+**/*.egg-info/
+**/*.egg
+**/dist/
+**/build/
+
+# Environment variables
+.env
+
+# Other
+#**/*.csv
+
+# Testing program
+**/Testing_DB.py

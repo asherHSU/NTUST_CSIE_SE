@@ -1,0 +1,15 @@
+{
+	"status": "success",
+	"code": 200,
+	"data": {
+		"ClinicRoom": [
+			{ "id": 1,"name":"RoomA", "subject": 1, "nowNumber": 1, "isActive": false },
+			{ "id": 2,"name":"RoomB", "subject": 2, "nowNumber": 1, "isActive": true },
+			{ "id": 3,"name":"RoomC", "subject": 3, "nowNumber": 1, "isActive": true },
+			{ "id": 4,"name":"RoomD", "subject": 4, "nowNumber": 1, "isActive": true },
+			{ "id": 5,"name":"RoomE", "subject": 5, "nowNumber": 1, "isActive": true },
+			{ "id": 6,"name":"RoomF", "subject": 6, "nowNumber": 0, "isActive": false },
+			{ "id": 7,"name":"RoomG", "subject": 7, "nowNumber": 0, "isActive": false }
+		]
+	}
+}

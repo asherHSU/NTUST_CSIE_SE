@@ -1,0 +1,9 @@
+{
+  "status": "success",
+  "code": 200,
+  "data": {
+    "Patient": {
+      "id": 1
+    }
+  }
+}

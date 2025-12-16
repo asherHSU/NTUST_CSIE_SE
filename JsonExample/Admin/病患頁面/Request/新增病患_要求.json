@@ -1,0 +1,10 @@
+{
+  "data": {
+    "Patient": {
+      "name": "王中立",
+      "humanId": "B987654321",
+      "birthday": "1988-11-01",
+      "gender": "male"
+    }
+  }
+}
